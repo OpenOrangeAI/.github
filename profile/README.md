@@ -1,29 +1,27 @@
-# OpenOrange
+[![OpenOrange — Give your AI agent its own computer.](https://raw.githubusercontent.com/OpenOrangeAI/.github/main/profile/openorange.png)](https://openorange.ai/)
 
-**The private cloud for AI agents.** Every agent gets its own computer, every model shares one API, and every dollar is traced.
+**OpenOrange is a private cloud for AI agents.** Run OpenClaw and Hermes on their own machines, connect your tools and decide what each agent can access and spend.
 
-- **Website:** [openorange.ai](https://openorange.ai)
-- **Documentation:** [docs.openorange.ai](https://docs.openorange.ai)
-- **Console / Start a Sunport:** [app.openorange.ai](https://app.openorange.ai)
-- **X:** [@OpenOrangeAI](https://x.com/OpenOrangeAI)
+[Website](https://openorange.ai/) · [Start a Sunport](https://app.openorange.ai/sign-up) · [Documentation](https://docs.openorange.ai/) · [@OpenOrangeAI](https://x.com/OpenOrangeAI)
+
+## [OpenOrange CLI and Agent Skill](https://github.com/OpenOrangeAI/openorange)
+
+Install the `oo` command with [uv](https://docs.astral.sh/uv/) and Python 3.11 or later.
+
+```sh
+uv tool install openorange
+oo login
+oo agents list
+```
+
+Use `oo start` for a trial or `oo login` for an existing Sunport, your private AI workspace. Run `oo skill install` to add the [OpenOrange skill](https://docs.openorange.ai/for-agents/install-the-openorange-skill) to your coding agent.
+
+[Verify a download](https://github.com/OpenOrangeAI/openorange#install) · [CLI reference](https://docs.openorange.ai/reference/cli/oo) · [Proprietary license](https://github.com/OpenOrangeAI/openorange/blob/main/LICENSE)
 
 ## Packages
 
-| Project | Install | Description |
-| --- | --- | --- |
-| [**`OpenOrangeAI/openorange`**](https://github.com/OpenOrangeAI/openorange) | `uv tool install openorange` · `pip install openorange` · `npm install -g @openorangeai/openorange` | Official OpenOrange CLI (`oo`) & Agent Skill (`SKILL.md`) for people and coding agents |
-| [**`OpenOrangeAI/homebrew-tap`**](https://github.com/OpenOrangeAI/homebrew-tap) | `brew install openorangeai/tap/openorange` | Official Homebrew tap for macOS & Linux |
+- [PyPI](https://pypi.org/project/openorange/) · `pip install openorange`
+- [npm](https://www.npmjs.com/package/@openorangeai/openorange) · `npm install -g @openorangeai/openorange`
+- [Homebrew for macOS and Linux](https://github.com/OpenOrangeAI/homebrew-tap) · `brew install openorangeai/tap/openorange`
 
-## Quick Start
-
-To try the CLI without a global install, run `npx @openorangeai/openorange --help` (Node.js 18+ and Python 3.11+).
-
-```bash
-# Install the OpenOrange CLI (oo)
-uv tool install openorange
-
-# Sign in (for a trial Sunport, run oo start instead)
-oo login
-oo skill install
-oo agents list
-```
+To try the CLI without a global install, run `npx @openorangeai/openorange --help` with Node.js 18+ and Python 3.11+.
