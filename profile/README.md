@@ -1,8 +1,8 @@
-[![OpenOrange — Give your AI agent its own computer.](https://raw.githubusercontent.com/OpenOrangeAI/.github/main/profile/openorange.png)](https://openorange.ai/)
+[![OpenOrange — Give your AI agent its own computer.](https://raw.githubusercontent.com/OpenOrangeAI/.github/main/profile/openorange.png)](https://openorange.ai/?utm_source=github&utm_medium=referral&utm_content=org-banner)
 
 **OpenOrange is a private cloud for AI agents.** Run OpenClaw and Hermes on their own machines, connect your tools and decide what each agent can access and spend.
 
-[Website](https://openorange.ai/) · [Start a Sunport](https://app.openorange.ai/sign-up) · [Documentation](https://docs.openorange.ai/) · [@OpenOrangeAI](https://x.com/OpenOrangeAI)
+[Website](https://openorange.ai/?utm_source=github&utm_medium=referral&utm_content=org-website) · [Start a Sunport](https://app.openorange.ai/sign-up?ref=github-org&cta=start&utm_source=github&utm_medium=referral) · [Documentation](https://docs.openorange.ai/) · [@OpenOrangeAI](https://x.com/OpenOrangeAI)
 
 ## [OpenOrange CLI and Agent Skill](https://github.com/OpenOrangeAI/openorange)
 
