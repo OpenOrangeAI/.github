@@ -14,7 +14,7 @@ oo login
 oo agents list
 ```
 
-Use `oo start` for a trial or `oo login` for an existing Sunport, your private AI workspace. Run `oo skill install` to add the [OpenOrange skill](https://docs.openorange.ai/for-agents/install-the-openorange-skill) to your coding agent.
+[Sign up](https://app.openorange.ai/sign-up?ref=github-org&cta=start&utm_source=github&utm_medium=referral) for a free trial, then run `oo login` to connect to your Sunport, your private AI workspace. Run `oo skill install` to add the [OpenOrange skill](https://docs.openorange.ai/for-agents/install-the-openorange-skill) to your coding agent.
 
 [Verify a download](https://github.com/OpenOrangeAI/openorange#install) · [CLI reference](https://docs.openorange.ai/reference/cli/oo) · [Proprietary license](https://github.com/OpenOrangeAI/openorange/blob/main/LICENSE)
 
